@@ -7,3 +7,4 @@
 /[UserSettings]/
 *.csproj
 *.unityproj
+.DS_Store
